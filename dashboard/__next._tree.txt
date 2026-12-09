@@ -1,4 +1,4 @@
 :HL["/_next/static/css/17ad05e0b1aa3a1a.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":{"n":"screen","t":"c","k":"dashboard","s":["_not-found","_global-error"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"Nvz0uPwcl1m8mLb67sHbG","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+1:[["children",{"s":{"n":"screen","t":"c","k":"dashboard","s":["_not-found","_global-error","partners","sponsors"]},"h":131168,"c":"$Q2"}]]
+0:{"b":"oOA5jZFTLQg1lO4kfnYPY","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
