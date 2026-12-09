@@ -1,4 +1,4 @@
 :HL["/_next/static/css/17ad05e0b1aa3a1a.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"screen","t":"c","k":"game/demo/organizer","s":["_not-found","_global-error"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"nZvOozvQCv4kqg8Wiv1Bg","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"qwKlDDy7uAsaFOpMET9KJ","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

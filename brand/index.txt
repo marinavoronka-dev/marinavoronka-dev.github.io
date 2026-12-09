@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
 2:"static/chunks/892-145945aba5e14b93.js"
 3:"static/chunks/936-fb80dd342734365d.js"
-4:"static/chunks/app/page-1a54522bca1b6feb.js"
+4:"static/chunks/app/page-6c3591406b9c0429.js"
 5:I[9936,["892","$2","936","$3","974","$4"],"Theme"]
 6:I[1133,[],""]
 7:I[4297,[],""]
@@ -18,9 +18,9 @@ f:"$Sreact.suspense"
 b:X
 c:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Ld",null,["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":false,"v":null}}]]
 a:[["children",{"s":{"n":"screen","t":"c","k":"brand","s":["_not-found","_global-error"]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$b"},"c":"$Qc"}]]
-0:{"P":null,"c":["","brand",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/17ad05e0b1aa3a1a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ru","suppressHydrationWarning":true,"children":["$","body",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L8",null,{"children":["$","div",null,{"className":"tc-card","children":[["$","h1",null,{"children":"Письмо потеряло адрес"}],["$","p",null,{"children":"Такой страницы нет."}],["$","$L9",null,{"href":"/","children":"Вернуться на главную"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":"$L13"}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":"$L16"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$17",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"nZvOozvQCv4kqg8Wiv1Bg"}
-18:"static/chunks/app/%5B...screen%5D/page-cf01d553b3d6bed5.js"
-19:I[4728,["892","$2","936","$3","881","$18"],"Prototype"]
+0:{"P":null,"c":["","brand",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/17ad05e0b1aa3a1a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ru","suppressHydrationWarning":true,"children":["$","body",null,{"children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L8",null,{"children":["$","div",null,{"className":"tc-card","children":[["$","h1",null,{"children":"Письмо потеряло адрес"}],["$","p",null,{"children":"Такой страницы нет."}],["$","$L9",null,{"href":"/","children":"Вернуться на главную"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":"$L13"}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":"$L16"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$17",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"qwKlDDy7uAsaFOpMET9KJ"}
+18:"static/chunks/app/%5B...screen%5D/page-eaad302e767a184c.js"
+19:I[7211,["892","$2","936","$3","881","$18"],"Prototype"]
 b:C
 d:["$","$L19",null,{"route":"brand"}]
 13:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
