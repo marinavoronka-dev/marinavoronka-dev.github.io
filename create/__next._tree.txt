@@ -1,4 +1,4 @@
-:HL["/_next/static/css/9f29790ccf512ab4.css","style"]
+:HL["/_next/static/css/93b5d414c6fdfc59.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"screen","t":"c","k":"create","s":["_not-found","_global-error","details","partners","placement-terms","sponsors"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"Mp5PxoyL61oIJZk4DGiIb","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"_ZOnMv3Lxo6TjmAW4TvBk","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
